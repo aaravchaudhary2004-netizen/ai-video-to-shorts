@@ -1,7 +1,9 @@
+﻿# AI Video to Shorts
 <div align="center">
   <img src="./assets/repo-banner.svg" alt="AI Video to Shorts Banner" width="100%" />
 </div>
 
+Pipeline in Python (`yt-dlp`, Google GenAI, MediaPipe, and FFmpeg) that downloads source videos, selects highlight segments with Gemini, tracks subjects/faces, and renders `9:16` vertical clips.
 ---
 
 ### `01 // PIPELINE_ARCHITECTURE`

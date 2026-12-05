@@ -1,36 +1,18 @@
-<svg width="100%" height="220" viewBox="0 0 1200 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+﻿<svg width="1000" height="220" viewBox="0 0 1000 220" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="220" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#030712"/><stop offset="50%" stop-color="#0B1120"/><stop offset="100%" stop-color="#020617"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
-    <linearGradient id="scan" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/><stop offset="50%" stop-color="#00FF9D" stop-opacity="1"/><stop offset="100%" stop-color="#7000FF" stop-opacity="0"/>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f5d4"/>
+      <stop offset="100%" stop-color="#f15bb5"/>
     </linearGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#00F0FF" stroke-opacity="0.06" stroke-width="1"/>
-    </pattern>
   </defs>
-  <rect width="1200" height="220" rx="14" fill="url(#bg)"/>
-  <rect width="1200" height="220" rx="14" fill="url(#grid)"/>
-  <rect x="2" y="2" width="1196" height="216" rx="13" stroke="#00F0FF" stroke-opacity="0.3" stroke-width="1.5"/>
-  <path d="M 18 45 L 18 18 L 55 18" stroke="#00F0FF" stroke-width="2.5" fill="none"/>
-  <path d="M 1182 45 L 1182 18 L 1145 18" stroke="#00F0FF" stroke-width="2.5" fill="none"/>
-  <path d="M 18 175 L 18 202 L 55 202" stroke="#7000FF" stroke-width="2.5" fill="none"/>
-  <path d="M 1182 175 L 1182 202 L 1145 202" stroke="#7000FF" stroke-width="2.5" fill="none"/>
-  <g transform="translate(1055, 110)">
-    <rect x="-52" y="-76" width="104" height="152" rx="12" stroke="#00F0FF" stroke-opacity="0.5" stroke-width="2" fill="#00F0FF" fill-opacity="0.04"/>
-    <circle r="24" stroke="#00FF9D" stroke-width="2" stroke-dasharray="12 6"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite"/></circle>
-    <polygon points="-6,-9 -6,9 10,0" fill="#00F0FF"/>
-    <text x="0" y="62" fill="#00FF9D" font-family="monospace" font-size="10" text-anchor="middle" letter-spacing="2">9:16 // AI</text>
-  </g>
-  <line x1="18" y1="0" x2="1182" y2="0" stroke="url(#scan)" stroke-width="2"><animate attributeName="y1" values="18;202;18" dur="5s" repeatCount="indefinite"/><animate attributeName="y2" values="18;202;18" dur="5s" repeatCount="indefinite"/></line>
-  <text x="50" y="48" fill="#00FF9D" font-family="monospace" font-size="12" letter-spacing="3">MODULE // SYS-02  |  AUTONOMOUS VIDEO ENGINE</text>
-  <text x="50" y="108" fill="#F8FAFC" font-family="Segoe UI, Roboto, sans-serif" font-weight="800" font-size="42" letter-spacing="3">AI-VIDEO-TO-SHORTS</text>
-  <text x="50" y="144" fill="#00F0FF" font-family="monospace" font-size="15" letter-spacing="1.5">YT-DLP INGEST  //  GEMINI HIGHLIGHT SCORING  //  MEDIAPIPE FACE TRACKING  //  FFMPEG RENDER</text>
-  <rect x="50" y="168" width="145" height="26" rx="5" fill="#00F0FF" fill-opacity="0.1" stroke="#00F0FF" stroke-opacity="0.4"/>
-  <text x="122" y="185" fill="#00F0FF" font-family="monospace" font-size="11" text-anchor="middle">PYTHON 3.11+</text>
-  <rect x="208" y="168" width="165" height="26" rx="5" fill="#7000FF" fill-opacity="0.15" stroke="#7000FF" stroke-opacity="0.5"/>
-  <text x="290" y="185" fill="#C4B5FD" font-family="monospace" font-size="11" text-anchor="middle">GOOGLE GENAI SDK</text>
-  <rect x="386" y="168" width="185" height="26" rx="5" fill="#00FF9D" fill-opacity="0.1" stroke="#00FF9D" stroke-opacity="0.4"/>
-  <text x="478" y="185" fill="#00FF9D" font-family="monospace" font-size="11" text-anchor="middle">9:16 VERTICAL CROP</text>
+  <rect width="1000" height="220" rx="12" fill="url(#bg)" stroke="#00f5d4" stroke-width="2"/>
+  <text x="40" y="42" fill="#00f5d4" font-family="Consolas, monospace" font-size="14" letter-spacing="2">SYS.HUD // AI VIDEO TO SHORTS</text>
+  <text x="40" y="102" fill="url(#accent)" font-family="Consolas, monospace" font-size="36" font-weight="bold">9:16 VERTICAL CLIP PIPELINE</text>
+  <text x="40" y="140" fill="#cbd5e1" font-family="Consolas, monospace" font-size="16">yt-dlp // GOOGLE GENAI // MEDIAPIPE // FFMPEG</text>
+  <rect x="40" y="160" width="170" height="24" rx="4" fill="#00f5d4" fill-opacity="0.12" stroke="#00f5d4" stroke-width="1"/>
+  <text x="52" y="176" fill="#00f5d4" font-family="Consolas, monospace" font-size="12">PIPELINE: READY</text>
 </svg>
